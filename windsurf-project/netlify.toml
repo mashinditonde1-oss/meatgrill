@@ -5,15 +5,23 @@
 [build.environment]
   NODE_VERSION = "18"
 
+# Main site routes
 [[redirects]]
   from = "/*"
-  to = "/admin/login.html"
+  to = "/index.html"
   status = 200
 
+# Admin routes
 [[redirects]]
   from = "/admin"
   to = "/admin/login.html"
   status = 301
+
+# SPA fallback for client-side routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
 
 [[headers]]
   for = "/*"
@@ -22,5 +30,5 @@
     X-Content-Type-Options = "nosniff"
     X-XSS-Protection = "1; mode=block"
     Referrer-Policy = "strict-origin-when-cross-origin"
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data:;"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; img-src 'self' data: https:;"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
