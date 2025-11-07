@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meat Grill Bindura | Premium Grilled Meats & More</title>
+    <meta name="description" content="Experience the finest grilled meats in Bindura. Savor our flame-grilled steaks, kebabs, and ribs in a cozy atmosphere or order for takeaway.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="css/cookie-consent.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader">
+        <div class="loader-grill">
+            <div class="flame"></div>
+            <div class="grill">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="logo-container" data-aos="zoom-in" data-aos-delay="100">
+                <img src="https://placehold.co/300x100?text=Meat+Grill+Logo" alt="Meat Grill Logo" id="logo">
+            </div>
+            <h1 data-aos="fade-up" data-aos-delay="200">The Home of Grill</h1>
+            <p class="tagline" data-aos="fade-up" data-aos-delay="300">Savor the flavor of perfectly grilled meats</p>
+            <div class="cta-buttons" data-aos="fade-up" data-aos-delay="400">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Make Reservation</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+        <nav class="sticky-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="images/logo-small.png" alt="Meat Grill">
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#" id="menu-btn">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+            <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Our Story</span>
+                <h2>About Us</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <h3>Welcome to Meat Grill Bindura</h3>
+                    <p>Established with a passion for authentic flame-grilled flavors, Meat Grill Bindura has been serving the finest grilled meats since our inception. Our commitment to quality and taste has made us a beloved destination for food enthusiasts across Zimbabwe.</p>
+                    <p>We source only the freshest, locally-sourced ingredients and use traditional grilling techniques to bring out the natural flavors of our premium cuts.</p>
+                    <div class="features-grid">
+                        <div class="feature" data-aos="fade-up" data-aos-delay="100">
+                            <i class="fas fa-utensils"></i>
+                            <h4>Fresh Ingredients</h4>
+                            <p>100% locally sourced, fresh ingredients</p>
+                        </div>
+                        <div class="feature" data-aos="fade-up" data-aos-delay="200">
+                            <i class="fas fa-fire"></i>
+                            <h4>Flame Grilled</h4>
+                            <p>Perfectly grilled over open flame</p>
+                        </div>
+                        <div class="feature" data-aos="fade-up" data-aos-delay="300">
+                            <i class="fas fa-award"></i>
+                            <h4>Quality Service</h4>
+                            <p>Exceptional dining experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Our Restaurant">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+            <section id="gallery" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Our Gallery</span>
+                <h2>Food & Ambiance</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="gallery-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="ambiance">Ambiance</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="food" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877039348bf?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Grilled Steak">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Grilled Steak</h4>
+                            <p>Our signature dish</p>
+                            <a href="#" class="gallery-zoom"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food" data-aos="zoom-in" data-aos-delay="150">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="BBQ Ribs">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>BBQ Ribs</h4>
+                            <p>Fall-off-the-bone tender</p>
+                            <a href="#" class="gallery-zoom"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="ambiance" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Cozy Interior</h4>
+                            <p>Perfect for any occasion</p>
+                            <a href="#" class="gallery-zoom"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Special Events">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Special Events</h4>
+                            <p>Celebrate with us</p>
+                            <a href="#" class="gallery-zoom"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="food" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Kebabs">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Grilled Kebabs</h4>
+                            <p>Perfectly seasoned</p>
+                            <a href="#" class="gallery-zoom"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="ambiance" data-aos="zoom-in" data-aos-delay="350">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3" alt="Happy Customers">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Happy Moments</h4>
+                            <p>Creating memories</p>
+                            <a href="#" class="gallery-zoom"><i class="fas fa-search-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="#" class="btn btn-primary">View More Photos</a>
+            </div>
+        </div>
+    </section>
+
+            <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Get In Touch</span>
+                <h2>Contact Us</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Have questions or want to make a reservation? Reach out to us through any of these channels.</p>
+            </div>
+            
+            <div class="locations-container">
+                <div class="location-tabs">
+                    <button class="location-tab active" data-location="bindura">Bindura Branch</button>
+                    <button class="location-tab" data-location="harare">Harare Branch</button>
+                </div>
+                
+                <div class="location-content active" id="bindura-location">
+                    <div class="contact-container">
+                        <div class="contact-info" data-aos="fade-right">
+                            <div class="info-box">
+                                <div class="icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="details">
+                                    <h4>Our Location</h4>
+                                    <p class="address">
+                                        <i class="fas fa-map-marker-alt pulse-icon"></i>
+                                        <span>94/95 Simamwi Complex<br>Second Street, Bindura<br>Zimbabwe</span>
+                                    </p>
+                                    <a href="https://maps.google.com?q=94/95+Simamwi+Complex+Second+Street+Bindura" target="_blank" class="direction-btn">
+                                        <i class="fas fa-directions"></i> Get Directions
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="info-box">
+                                <div class="icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="details">
+                                    <h4>Phone & WhatsApp</h4>
+                                    <div class="contact-method">
+                                        <i class="fas fa-phone-alt pulse-icon"></i>
+                                        <div>
+                                            <a href="tel:+263773261060" class="phone-number">+263 77 326 1060</a>
+                                            <span class="contact-label">(Main Line)</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-method">
+                                        <i class="fab fa-whatsapp pulse-icon"></i>
+                                        <div>
+                                            <a href="https://wa.me/263773261060" class="whatsapp-btn">
+                                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="info-box">
+                                <div class="icon">
+                                    <i class="far fa-clock"></i>
+                                </div>
+                                <div class="details">
+                                    <h4>Opening Hours</h4>
+                                    <div class="opening-hours">
+                                        <div class="day">
+                                            <span>Monday - Friday</span>
+                                            <span>09:00 AM - 09:00 PM</span>
+                                        </div>
+                                        <div class="day">
+                                            <span>Saturday</span>
+                                            <span>09:00 AM - 10:00 PM</span>
+                                        </div>
+                                        <div class="day">
+                                            <span>Sunday</span>
+                                            <span>09:00 AM - 09:00 PM</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-form" data-aos="fade-left">
+                            <h3>Send us a Message</h3>
+                            <form id="contactForm">
+                                <div class="form-group">
+                                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="message" name="message" placeholder="Your Message" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-content" id="harare-location">
+                    <div class="contact-container">
+                        <div class="contact-info" data-aos="fade-right">
+                            <div class="info-box">
+                                <div class="icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="details">
+                                    <h4>Our Location</h4>
+                                    <p class="address">
+                                        <i class="fas fa-map-marker-alt pulse-icon"></i>
+                                        <span>123 Harare Street<br>Harare CBD<br>Zimbabwe</span>
+                                    </p>
+                                    <a href="#" class="direction-btn">
+                                        <i class="fas fa-directions"></i> Get Directions
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="info-box">
+                                <div class="icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="details">
+                                    <h4>Phone & WhatsApp</h4>
+                                    <div class="contact-method">
+                                        <i class="fas fa-phone-alt pulse-icon"></i>
+                                        <div>
+                                            <a href="tel:+263786118764" class="phone-number">+263 78 611 8764</a>
+                                            <span class="contact-label">(Harare Branch)</span>
+                                        </div>
+                                    </div>
+                                    <div class="contact-method">
+                                        <i class="fab fa-whatsapp pulse-icon"></i>
+                                        <div>
+                                            <a href="https://wa.me/263786118764" class="whatsapp-btn">
+                                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="info-box">
+                                <div class="icon">
+                                    <i class="far fa-clock"></i>
+                                </div>
+                                <div class="details">
+                                    <h4>Opening Hours</h4>
+                                    <div class="opening-hours">
+                                        <div class="day">
+                                            <span>Monday - Friday</span>
+                                            <span>09:00 AM - 09:00 PM</span>
+                                        </div>
+                                        <div class="day">
+                                            <span>Saturday</span>
+                                            <span>09:00 AM - 10:00 PM</span>
+                                        </div>
+                                        <div class="day">
+                                            <span>Sunday</span>
+                                            <span>09:00 AM - 09:00 PM</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form" data-aos="fade-left">
+                            <h3>Send us a Message</h3>
+                            <form id="harareContactForm">
+                                <div class="form-group">
+                                    <input type="text" id="harareName" name="name" placeholder="Your Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="harareEmail" name="email" placeholder="Your Email" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" id="hararePhone" name="phone" placeholder="Your Phone Number">
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="harareMessage" name="message" placeholder="Your Message" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-media-section">
+                    <h4>Connect With Us</h4>
+                    <p class="social-intro">Follow us on social media for the latest updates and promotions</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/meatgrillHre/" target="_blank" class="social-icon" data-tooltip="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            <span class="social-tooltip">Facebook</span>
+                        </a>
+                        <a href="https://www.instagram.com/meatgrill_zim/" target="_blank" class="social-icon" data-tooltip="Instagram">
+                            <i class="fab fa-instagram"></i>
+                            <span class="social-tooltip">Instagram</span>
+                        </a>
+                        <a href="#" class="social-icon" data-tooltip="Twitter">
+                            <i class="fab fa-twitter"></i>
+                            <span class="social-tooltip">Twitter</span>
+                        </a>
+                    </div>
+                    <div class="social-cta">
+                        <p>Tag us in your photos <i class="fas fa-hashtag"></i> <strong>MeatGrillZim</strong></p>
+                    </div>
+                </div>
+                
+                <div class="contact-form" data-aos="fade-left">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="reservation">Table Reservation</option>
+                                <option value="catering">Catering Inquiry</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container" data-aos="fade-up">
+                <div class="mapouter">
+                    <div class="gmap_canvas">
+                        <iframe 
+                            width="100%" 
+                            height="450" 
+                            id="gmap_canvas" 
+                            src="https://maps.google.com/maps?q=Simwami%20Complex%2C%2094%2F95%20Second%20Street%2C%20Bindura%2C%20Zimbabwe&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            frameborder="0" 
+                            scrolling="no" 
+                            marginheight="0" 
+                            marginwidth="0">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Customer Reviews</span>
+                <h2>Dining Experiences</h2>
+                <div class="divider"></div>
+                <p class="section-desc">See what our customers are saying about their dining experience at Meat Grill Bindura.</p>
+            </div>
+            
+            <!-- Review Form with Chef -->
+            <div class="review-form-container" data-aos="fade-up">
+                <div class="chef-character" id="chefCharacter">
+                    <div class="chef-head">
+                        <div class="chef-face">
+                            <div class="chef-eyes">
+                                <div class="chef-eye left-eye"></div>
+                                <div class="chef-eye right-eye"></div>
+                            </div>
+                            <div class="chef-mouth"></div>
+                        </div>
+                        <div class="chef-hat">
+                            <div class="chef-hat-top"></div>
+                            <div class="chef-hat-brim"></div>
+                        </div>
+                    </div>
+                    <div class="chef-body">
+                        <div class="chef-neck"></div>
+                        <div class="chef-apron"></div>
+                    </div>
+                </div>
+                <h3>Write a Review</h3>
+                <form id="reviewForm" class="review-form">
+                    <div class="form-group">
+                        <label for="reviewerName">Your Name</label>
+                        <input type="text" id="reviewerName" name="reviewerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Rating</label>
+                        <div class="star-rating">
+                            <input type="radio" id="star5" name="rating" value="5" required>
+                            <label for="star5" title="5 stars">★</label>
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4" title="4 stars">★</label>
+                            <input type="radio" id="star3" name="rating" value="3">
+                            <label for="star3" title="3 stars">★</label>
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2" title="2 stars">★</label>
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1" title="1 star">★</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reviewText">Your Review</label>
+                        <textarea id="reviewText" name="reviewText" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit Review</button>
+                </form>
+            </div>
+            
+            <!-- Reviews Container -->
+            <div id="reviewsContainer" class="reviews-container">
+                <!-- Reviews will be dynamically loaded here -->
+            </div>
+            
+            <!-- Template for review cards (hidden) -->
+            <template id="reviewTemplate">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar"></div>
+                            <div class="reviewer-details">
+                                <h4 class="reviewer-name"></h4>
+                                <div class="review-rating"></div>
+                                <span class="review-date"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p class="review-text"></p>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </section>
+    </main>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="subtitle">Our Delicious</span>
+                <h2>Specialty Menu</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Savor our signature dishes made with the finest ingredients</p>
+            </div>
+
+            <!-- Location Selector -->
+            <div class="location-selector" data-aos="fade-up">
+                <h3>Select Your Location</h3>
+                <div class="location-buttons">
+                    <button class="location-btn active" data-location="bindura">
+                        <i class="fas fa-map-marker-alt"></i> Bindura Branch
+                        <span>94/95 Simamwi Complex</span>
+                    </button>
+                    <button class="location-btn" data-location="harare">
+                        <i class="fas fa-map-marker-alt"></i> Harare Branch
+                        <span>123 Harare Street</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs" data-aos="fade-up">
+                <button class="tab-btn active" data-category="all">All Items</button>
+                <button class="tab-btn" data-category="meals">Meals</button>
+                <button class="tab-btn" data-category="burgers">Burgers</button>
+                <button class="tab-btn" data-category="chicken">Chicken</button>
+                <button class="tab-btn" data-category="sides">Sides</button>
+                <button class="tab-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-items" data-aos="fade-up" data-aos-delay="100">
+                <!-- Meals -->
+                <div class="menu-item" data-category="meals">
+                    <div class="item-image">
+                        <img src="images/meals/quarter-chicken.jpg" alt="Quarter Chicken" loading="lazy">
+                        <div class="item-price">$6.00</div>
+                    </div>
+                    <div class="item-details">
+                        <h3>Quarter Chicken</h3>
+                        <p>Juicy quarter chicken served with your choice of 2 sides</p>
+                        <div class="item-actions">
+                            <button class="btn btn-outline add-to-cart" data-item="Quarter Chicken" data-price="6.00">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="meals">
+                    <div class="item-image">
+                        <img src="images/meals/half-chicken.jpg" alt="Half Chicken" loading="lazy">
+                        <div class="item-price">$11.00</div>
+                    </div>
+                    <div class="item-details">
+                        <h3>Half Chicken</h3>
+                        <p>Half chicken with your choice of 2 sides and a drink</p>
+                        <div class="item-actions">
+                            <button class="btn btn-outline add-to-cart" data-item="Half Chicken" data-price="11.00">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="meals">
+                    <div class="item-image">
+                        <img src="images/meals/full-chicken.jpg" alt="Full Chicken" loading="lazy">
+                        <div class="item-price">$21.00</div>
+                    </div>
+                    <div class="item-details">
+                        <h3>Full Chicken</h3>
+                        <p>Whole chicken with 4 sides and 2 drinks</p>
+                        <div class="item-actions">
+                            <button class="btn btn-outline add-to-cart" data-item="Full Chicken" data-price="21.00">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Burgers -->
+                <div class="menu-item" data-category="burgers">
+                    <div class="item-image">
+                        <img src="images/burgers/cheeseburger.jpg" alt="Cheeseburger" loading="lazy">
+                        <div class="item-price">$4.50</div>
+                    </div>
+                    <div class="item-details">
+                        <h3>Classic Cheeseburger</h3>
+                        <p>Beef patty with cheese, lettuce, tomato, and special sauce</p>
+                        <div class="item-actions">
+                            <button class="btn btn-outline add-to-cart" data-item="Cheeseburger" data-price="4.50">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="burgers">
+                    <div class="item-image">
+                        <img src="images/burgers/chicken-burger.jpg" alt="Chicken Burger" loading="lazy">
+                        <div class="item-price">$5.00</div>
+                    </div>
+                    <div class="item-details">
+                        <h3>Chicken Burger</h3>
+                        <p>Grilled chicken breast with mayo, lettuce, and tomato</p>
+                        <div class="item-actions">
+                            <button class="btn btn-outline add-to-cart" data-item="Chicken Burger" data-price="5.00">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sides -->
+                <div class="menu-item" data-category="sides">
+                    <div class="item-image">
+                        <img src="images/sides/chips.jpg" alt="Chips" loading="lazy">
+                        <div class="item-price">$2.50</div>
+                    </div>
+                    <div class="item-details">
+                        <h3>French Fries</h3>
+                        <p>Crispy golden fries with a pinch of salt</p>
+                        <div class="item-actions">
+                            <button class="btn btn-outline add-to-cart" data-item="French Fries" data-price="2.50">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="item-image">
+                        <img src="images/drinks/soft-drink.jpg" alt="Soft Drink" loading="lazy">
+                        <div class="item-price">$1.50</div>
+                    </div>
+                    <div class="item-details">
+                        <h3>Soft Drinks</h3>
+                        <p>Coke, Fanta, Sprite, or Orange</p>
+                        <div class="item-actions">
+                            <button class="btn btn-outline add-to-cart" data-item="Soft Drink" data-price="1.50">
+                                <i class="fas fa-plus"></i> Add to Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="order-summary" data-aos="fade-up">
+                <div class="order-header">
+                    <h3>Your Order</h3>
+                    <button class="clear-cart-btn" title="Clear all items">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                </div>
+                <div class="order-items">
+                    <div class="empty-cart-message">
+                        <i class="fas fa-shopping-cart"></i>
+                        <p>Your cart is empty</p>
+                        <small>Add items to get started</small>
+                    </div>
+                    <!-- Order items will be added here dynamically -->
+                </div>
+                <div class="order-actions">
+                    <div class="order-total">
+                        <span>Total:</span>
+                        <span class="total-amount">$0.00</span>
+                    </div>
+                    <div class="checkout-buttons">
+                        <button class="btn btn-outline view-cart-btn">
+                            <i class="fas fa-eye"></i> View Cart
+                        </button>
+                        <button class="btn btn-primary checkout-btn" disabled>
+                            <i class="fab fa-whatsapp"></i> Checkout on WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Cart Modal -->
+            <div class="cart-modal">
+                <div class="cart-modal-content">
+                    <div class="cart-modal-header">
+                        <h3>Your Order Summary</h3>
+                        <button class="close-cart-modal">&times;</button>
+                    </div>
+                    <div class="cart-modal-body">
+                        <div class="selected-location">
+                            <i class="fas fa-store"></i>
+                            <div>
+                                <h4>Pickup Location</h4>
+                                <p class="location-name">Bindura Branch</p>
+                                <p class="location-address">94/95 Simamwi Complex, Second Street</p>
+                            </div>
+                        </div>
+                        <div class="cart-items-container">
+                            <!-- Cart items will be added here -->
+                        </div>
+                        <div class="customer-details">
+                            <h4>Your Details</h4>
+                            <div class="form-group">
+                                <input type="text" id="customer-name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="customer-phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="special-requests" placeholder="Special requests or notes (optional)"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cart-modal-footer">
+                        <div class="order-total">
+                            <span>Total:</span>
+                            <span class="modal-total-amount">$0.00</span>
+                        </div>
+                        <button class="btn btn-primary send-order-btn">
+                            <i class="fab fa-whatsapp"></i> Send Order via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        </div>
+    </div>
+
+    <!-- Order Form Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Place Your Order</h2>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Delivery Address</label>
+                    <textarea id="address" name="address" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="order">Your Order</label>
+                    <textarea id="order" name="order" rows="5" placeholder="Please list the items and quantities" required></textarea>
+                </div>
+                <button type="submit" class="btn">Place Order via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <img src="images/logo-white.png" alt="Meat Grill Bindura" class="footer-logo">
+                        <p>Experience the finest grilled meats in Bindura. We're committed to serving quality food with exceptional service in a warm and welcoming atmosphere.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#menu">Our Menu</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#testimonials">Testimonials</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Contact Info</h4>
+                        <ul class="contact-info">
+                            <li><i class="fas fa-map-marker-alt"></i> Simwami Complex, 94/95 Second Street, Bindura</li>
+                            <li><i class="fas fa-phone"></i> <a href="tel:+2637788811682">+263 77 888 11682</a></li>
+                            <li><i class="fas fa-envelope"></i> <a href="mailto:info@meatgrill.co.zw">info@meatgrill.co.zw</a></li>
+                        </ul>
+                        
+                        <h4 class="opening-hours">Opening Hours</h4>
+                        <ul class="opening-hours">
+                            <li><span>Monday - Friday:</span> 10:00 AM - 10:00 PM</li>
+                            <li><span>Saturday - Sunday:</span> 11:00 AM - 11:00 PM</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to our newsletter for the latest updates and special offers.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your Email Address" required>
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                        <div class="payment-methods">
+                            <h5>We Accept:</h5>
+                            <div class="payment-icons">
+                                <i class="fab fa-cc-visa"></i>
+                                <i class="fab fa-cc-mastercard"></i>
+                                <i class="fab fa-cc-paypal"></i>
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; <span id="current-year">2025</span> Meat Grill Bindura. All Rights Reserved.</p>
+                    <div class="footer-links-bottom">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms & Conditions</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@17.8.3/dist/lazyload.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.5.0/lightgallery.min.js"></script>
+    
+    <!-- Main JavaScript File -->
+    <script src="js/script.js"></script>
+    <script src="js/reviews.js"></script>
+    
+    <script>
+        // Initialize AOS (Animate On Scroll)
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Initialize LazyLoad
+        var lazyLoadInstance = new LazyLoad({
+            elements_selector: ".lazy"
+        });
+        
+        // Gallery filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    button.classList.add('active');
+                    
+                    const filterValue = button.getAttribute('data-filter');
+                    
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Back to top button
+            const backToTopButton = document.querySelector('.back-to-top');
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('show');
+                } else {
+                    backToTopButton.classList.remove('show');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
